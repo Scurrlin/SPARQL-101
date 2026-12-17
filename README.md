@@ -8,6 +8,8 @@ However, there is another hidden benefit to great playlists: they are perfect su
 
 In this repository, I cover the entire process of extracting Spotify metadata from my wedding reception playlist, transforming it into RDF triples (subject-predicate-object), and finally loading the data as an RDF file that can be queried using SPARQL. I've also included instructions for how you can repeat this process on your own with any playlist of your choosing.
 
+This project was last updated in December 2026 and is no longer maintained.
+
 ## Table of Contents
 1. [Why SPARQL?](#why-sparql)
 2. [RDF Data Structure](#rdf-data-structure)
@@ -212,7 +214,7 @@ Pharrell Williams:
 
 2. **Setting up Environment Variables**:
 
-    After you've installed the necessary dependencies, you'll need to set up your environment variables. Create a new file named `.env` in the root of your project and add the following four variables. Don't forget to include them in your `.gitignore`!
+    After you've installed the necessary dependencies, you'll need to set up your environment variables. Copy `.env.example` to a new file named `.env` in the root of your project and fill in the following four variables. Don't forget to include them in your `.gitignore`!
 
     ```env
     SPOTIFY_CLIENT_ID=
