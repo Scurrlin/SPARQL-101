@@ -209,7 +209,7 @@ Pharrell Williams:
    Make sure you have the following dependencies installed:
 
    ```bash
-   pip3 install rdflib spotipy python-dotenv
+   pip3 install -r requirements.txt
    ```
 
 2. **Setting up Environment Variables**:
